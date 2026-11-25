@@ -1,0 +1,40 @@
+# Python caches
+**/__pycache__/
+**/*.py[cod]
+
+# Machine-specific metadata
+**/env.path
+**/host
+**/api.qcarchive.molssi.org_443/
+
+# Scheduler and runtime logs
+**/*.err
+**/*.out
+**/worker-logs/
+
+# Duplicated ForceBalance archives and scratch data
+**/optimize.tmp/
+**/optimize.tmp.tar.gz
+**/targets.tar.gz
+
+# Simulation trajectories and restart files
+**/*.dcd
+**/*.xtc
+**/*.trr
+**/*.cpt
+**/*.edr
+**/*.tpr
+
+# vdW evaluator working data: approximately 156 GB
+/02_train-vdw-02/train/working-data/
+
+# Exclude alkane chain-length/equilibration analyses
+/02_train-vdw-02/train/c10-equilibration-analysis/
+/02_train-vdw-02/train/c16-equilibration-analysis/
+/02_train-vdw-02/train/openmm-chain-length-continuations/
+/02_train-vdw-02/train/analyze_c16_density.py
+
+# Editor and OS files
+.DS_Store
+*~
+*.swp

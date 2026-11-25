@@ -1,0 +1,33 @@
+dataset,property_type,smiles,carbon_count,class_label
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCC,5,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCCC,6,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCCCC,7,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCCCCC,8,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCCCCCC,9,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCCCCCCC,10,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCCCCCCCC,11,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCCCCCCCCCC,13,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCCCCCCCCCCCC,15,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCCCCCCCCCCCCCC,16,linear alkane
+nonbonded_training_internal_alkanes_train.json,Hvap,C/C=C\CC,5,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Hvap,C/C=C\CCC,6,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Hvap,CC/C=C\CC,6,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Hvap,C/C=C\CCCC,7,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Hvap,CC/C=C\CCC,7,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Hvap,CCCC/C=C\CCCC,10,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Density,CCCCC,5,linear alkane
+nonbonded_training_internal_alkanes_train.json,Density,CCCCCC,6,linear alkane
+nonbonded_training_internal_alkanes_train.json,Density,CCCCCCC,7,linear alkane
+nonbonded_training_internal_alkanes_train.json,Density,CCCCCCCC,8,linear alkane
+nonbonded_training_internal_alkanes_train.json,Density,CCCCCCCCC,9,linear alkane
+nonbonded_training_internal_alkanes_train.json,Density,CCCCCCCCCC,10,linear alkane
+nonbonded_training_internal_alkanes_train.json,Density,CCCCCCCCCCC,11,linear alkane
+nonbonded_training_internal_alkanes_train.json,Density,CCCCCCCCCCCCC,13,linear alkane
+nonbonded_training_internal_alkanes_train.json,Density,CCCCCCCCCCCCCCCC,16,linear alkane
+nonbonded_training_internal_alkanes_train.json,Density,C/C=C\CC,5,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Density,C/C=C\CCC,6,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Density,CC/C=C\CC,6,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Density,C/C=C\CCCC,7,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Density,CC/C=C\CCC,7,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Density,CCCC/C=C\CCCC,10,linear cis internal alkene
+nonbonded_training_internal_alkanes_train.json,Density,CCCCCC/C=C\CCCCCCC,15,linear cis internal alkene

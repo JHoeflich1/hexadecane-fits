@@ -1,0 +1,102 @@
+dataset,property_type,smiles,carbon_count,class_label
+nonbonded_training_internal_alkanes_test.json,Hvap,C/C=C(/C)CC,6,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C/C=C\C(C)C,6,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C/C=C\C(C)(C)C,7,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC/C=C(/C)CC,7,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC/C=C\C(C)(C)C,8,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC=C(C)C,5,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C/C=C(\C)CC,6,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C/C=C/C(C)C,6,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC(C)=C(C)C,6,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CCC=C(C)C,6,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C/C=C/C(C)(C)C,7,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC(C)=CC(C)C,7,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC/C=C(\C)CC,7,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC(C)=CC(C)(C)C,8,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC/C=C/C(C)(C)C,8,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC(C)(C)/C=C/C(C)(C)C,10,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CCCCCCCCCCCC,12,linear alkane
+nonbonded_training_internal_alkanes_test.json,Hvap,CCCCCCCCCCCCC,13,linear alkane
+nonbonded_training_internal_alkanes_test.json,Hvap,CCCCCCCCCCCCCC,14,linear alkane
+nonbonded_training_internal_alkanes_test.json,Hvap,CCCCCCCCCCCCCCC,15,linear alkane
+nonbonded_training_internal_alkanes_test.json,Hvap,CCCCCCCCCCCCCCCC,16,linear alkane
+nonbonded_training_internal_alkanes_test.json,Hvap,CCCCCCCCCCCCCCCCC,17,linear alkane
+nonbonded_training_internal_alkanes_test.json,Hvap,CCCCCCCCCCCCCCCCCC,18,linear alkane
+nonbonded_training_internal_alkanes_test.json,Hvap,CCCCCCCCCCCCCCCCCCC,19,linear alkane
+nonbonded_training_internal_alkanes_test.json,Hvap,C/C=C/CC,5,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C/C=C/CCC,6,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC/C=C/CC,6,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C/C=C/CCCC,7,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,CC/C=C/CCC,7,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=C(C)CC,5,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CC(C)C,5,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CCCC,5,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=C(C)C(C)C,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=C(C)CCC,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=C(CC)CC,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CC(C)(C)C,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CC(C)CC,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CCC(C)C,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CCCCC,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=C(C)C(C)(C)C,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=C(C)CC(C)C,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=C(CC)C(C)C,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CCC(C)(C)C,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CCCCCC,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=C(C)C(CC)CC,8,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=C(C)CC(C)(C)C,8,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CCCCCCC,8,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CCCCCCCCC,10,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CCCCCCCCCCC,12,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Hvap,C=CCCCCCCCCCCCCCC,16,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC(C)CC(C)(C)C,8,branched alkane
+nonbonded_training_internal_alkanes_test.json,Density,C/C=C(/C)CC,6,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C/C=C\C(C)C,6,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C/C=C\C(C)(C)C,7,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC/C=C(/C)CC,7,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC/C=C\C(C)(C)C,8,branched cis internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC=C(C)C,5,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C/C=C(\C)CC,6,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C/C=C/C(C)C,6,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC(C)=C(C)C,6,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CCC=C(C)C,6,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C/C=C/C(C)(C)C,7,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC(C)=CC(C)C,7,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC/C=C(\C)CC,7,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC(C)=CC(C)(C)C,8,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC/C=C/C(C)(C)C,8,branched trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CCCCCCCCCCCC,12,linear alkane
+nonbonded_training_internal_alkanes_test.json,Density,CCCCCCCCCCCCC,13,linear alkane
+nonbonded_training_internal_alkanes_test.json,Density,CCCCCCCCCCCCCC,14,linear alkane
+nonbonded_training_internal_alkanes_test.json,Density,CCCCCCCCCCCCCCCC,16,linear alkane
+nonbonded_training_internal_alkanes_test.json,Density,C/C=C/CC,5,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C/C=C/CCC,6,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC/C=C/CC,6,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C/C=C/CCCC,7,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,CC/C=C/CCC,7,linear trans/unspecified internal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=C(C)CC,5,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CC(C)C,5,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCC,5,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=C(C)C(C)C,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=C(C)CCC,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=C(CC)CC,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CC(C)(C)C,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CC(C)CC,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCC(C)C,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCC,6,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=C(C)C(C)(C)C,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=C(C)CC(C)C,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=C(CC)C(C)C,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCC(C)(C)C,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCC,7,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=C(C)C(CC)CC,8,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=C(C)CC(C)(C)C,8,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCCC,8,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCCCC,9,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCCCCC,10,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCCCCCC,11,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCCCCCCC,12,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCCCCCCCC,13,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCCCCCCCCC,14,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCCCCCCCCCC,15,terminal alkene
+nonbonded_training_internal_alkanes_test.json,Density,C=CCCCCCCCCCCCCCC,16,terminal alkene
